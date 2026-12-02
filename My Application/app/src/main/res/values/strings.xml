@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PesoWise</string>
+    <string name="app_tagline">Every Peso. Every Purpose.</string>
+    <string name="biometric_title">Unlock PesoWise</string>
+    <string name="biometric_subtitle">Use your fingerprint, face, or device PIN to view your finances</string>
+</resources>

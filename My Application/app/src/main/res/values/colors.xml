@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#142B3A</color>
+    <color name="primary_variant">#0C1E29</color>
+    <color name="secondary">#16865B</color>
+    <color name="background">#F5F7F8</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- PesoWise brand colors -->
+    <color name="pesowise_green">#087F5B</color>
+    <color name="pesowise_gold">#D4AF37</color>
+    <color name="ic_launcher_background">#087F5B</color>
+</resources>
