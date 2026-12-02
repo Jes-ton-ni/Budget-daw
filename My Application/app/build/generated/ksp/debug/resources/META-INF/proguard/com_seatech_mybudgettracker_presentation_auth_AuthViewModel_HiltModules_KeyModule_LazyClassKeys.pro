@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.seatech.mybudgettracker.presentation.auth.AuthViewModel
