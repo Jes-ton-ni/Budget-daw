@@ -1,1 +1,0 @@
--keep,allowobfuscation,allowshrinking class com.seatech.mybudgettracker.presentation.budget.BudgetViewModel
